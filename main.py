@@ -10,6 +10,7 @@ import os
 
 LIMIT = 180
 
+# The frozen scene: a nearly-finished download in the small hours.
 PERCENT = "99%"
 SIZE = "4.2 GB"
 CLOCK = "2:47 a.m."
